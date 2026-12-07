@@ -54,7 +54,23 @@
 
 ## Bảo vệ dữ liệu cá nhân
 
-Điền ở Ngày 6.
+Mục tiêu. Bảo đảm nhân viên hỗ trợ có thể liên hệ đúng khách hàng khi xử lý hồ sơ được giao và nhóm có thể truy vết quyết định cấp quyền mà vẫn bảo vệ địa chỉ email.
+
+Quy tắc truy cập đề xuất. Gắn nhãn Hạn chế cho customers.email. Máy chủ chỉ trả email khi người yêu cầu có vai trò hỗ trợ, hồ sơ còn đang xử lý và đang được giao cho chính người đó. Máy chủ xác định khách hàng từ hồ sơ. Khi thiếu thông tin phân công hoặc hồ sơ hết hiệu lực, phản hồi phải loại địa chỉ email. Phạm vi quyền này không bao gồm xuất danh sách địa chỉ hoặc dùng email cho tiếp thị.
+
+| Vai trò | Trách nhiệm và bằng chứng bàn giao |
+| --- | --- |
+| Data Owner | Duyệt mục đích, phạm vi và thời hạn lưu. Ghi quyết định chấp nhận rủi ro còn lại hoặc yêu cầu sửa trước khi dùng dữ liệu thật. |
+| Data Steward | Duy trì mục catalog, định nghĩa “hồ sơ đang xử lý” và điều kiện thu hồi quyền. Liên kết mục catalog với phiên bản DPIA và bằng chứng kiểm thử. |
+| Data Custodian / nhóm backend | Thực thi kiểm tra trên máy chủ. Bàn giao tên endpoint, phiên bản mã nguồn, vị trí kiểm tra và cấu hình nhật ký. |
+| QA | Chạy các ca A–C bằng dữ liệu giả lập. Lưu kết quả thực tế, phiên bản đã thử và lỗi còn mở. |
+| Data Consumer / nhân viên hỗ trợ | Chỉ sử dụng địa chỉ để liên hệ phục vụ hồ sơ được giao. Báo cho Data Steward khi thấy địa chỉ ngoài phạm vi. |
+
+Tiêu chí nghiệm thu. Data Steward tập hợp dòng catalog, bằng chứng kiểm tra quyền trên máy chủ và kết quả A–C. Data Owner ghi ngày, phiên bản, điểm rủi ro còn lại và quyết định. Khi thay đổi cách phân công, trạng thái hồ sơ, nơi hiển thị email hoặc nội dung log, nhóm cập nhật DPIA và kiểm thử lại phần bị ảnh hưởng.
+
+Trạng thái phê duyệt. Bản đề xuất cho capstone. Đã có bằng chứng về yêu cầu quản trị. Việc triển khai, kiểm thử và phê duyệt sử dụng dữ liệu thật đang chờ xác nhận.
+
+[Bản nháp DPIA về quyền xem email](../dpia-nhap.md).
 
 > Thay dòng "Điền ở Ngày 6." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >

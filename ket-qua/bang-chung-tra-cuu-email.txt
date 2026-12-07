@@ -1,0 +1,25 @@
+Bằng chứng đối chiếu quyền xem email theo hồ sơ hỗ trợ
+
+Đã xác minh trong bộ dữ liệu mô phỏng của repo
+
+- du-lieu/he-thong.csv, dòng 3, liệt kê email trong các trường của crm_cskh, hệ thống hồ sơ khách cho tổng đài và ghi chú khiếu nại.
+- du-lieu/lineage.csv, dòng 2, ghi nhận luồng đồng bộ hồ sơ khách từ app_dat_xe sang crm_cskh mỗi giờ. Dòng này mô tả luồng ở cấp hệ thống.
+- capstone/van-hanh/charter-v0.md, dòng 48, dẫn tới ma trận truy cập Ngày 5 dưới dạng chỗ điền trong mẫu. Tệp ngay-05/ma-tran-truy-cap.csv vắng mặt trong bản làm việc đã kiểm tra.
+
+Bằng chứng do nhóm cung cấp
+
+- Mục 4 của bảng nhãn quản trị minh họa đề xuất nhãn Hạn chế cho customers.email và ghi “Nhân viên hỗ trợ được xem trong phạm vi hồ sơ đang xử lý.” Thông tin này mô tả điều kiện truy cập dự kiến.
+
+Kiểm chứng API còn chờ thực hiện
+
+- Hồ sơ được giao cho tài khoản hỗ trợ kiểm thử. Kỳ vọng API trả đúng email giả lập của khách hàng trong hồ sơ. Kết quả quan sát: chưa có.
+- Hồ sơ được giao cho nhân viên khác. Kỳ vọng API từ chối hoặc loại bỏ hay che email gốc theo chính sách áp dụng. Kết quả quan sát: chưa có.
+
+Repo hiện tại cung cấp dữ liệu mô phỏng và bộ kiểm tra bài lab. Chưa xác định được endpoint hoặc thành phần thực thi quyền theo hồ sơ từ các tệp hiện có.
+
+Phản hồi minh họa cho chính sách chặn toàn bộ hồ sơ ngoài phạm vi
+
+Hai phản hồi dưới đây là ví dụ giả lập. Chưa chạy kiểm thử trên CRM.
+
+- Hồ sơ được giao — HTTP 200, {"email":"khach-gia-lap@example.invalid"}.
+- Hồ sơ giao cho nhân viên khác — HTTP 403, {"error":"forbidden"}.
