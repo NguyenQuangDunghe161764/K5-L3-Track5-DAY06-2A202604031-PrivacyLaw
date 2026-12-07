@@ -1,2 +1,8 @@
 ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
-R1,Ảnh khuôn mặt bị lộ từ nhà cung cấp,LO_LOT,2,3,Hợp đồng xử lý dữ liệu; xóa ảnh sau 24 giờ,Trưởng vận hành tài xế,1,3
+R1,Lộ ảnh và vector có thể dẫn đến giả mạo danh tính tài xế,LO_LOT,3,3,"Mã hóa, tách khóa, giới hạn truy cập và xóa ảnh đã đối sánh; kiểm chứng xóa tại nhà cung cấp",Trưởng vận hành tài xế,1,3
+R2,Nhà cung cấp giữ hoặc dùng lại ảnh khác mục đích,SAI_MUC_DICH,3,3,"Bỏ quyền dùng lại trong hợp đồng, kiểm toán và thu chứng nhận xóa; dừng truyền khi chưa đạt",Giám đốc sản phẩm,2,3
+R3,Khóa nhầm hoặc giảm cơ hội nhận chuyến dẫn tới mất thu nhập,QUYET_DINH_TU_DONG,3,3,"Không khóa hoặc giảm chuyến chỉ vì điểm; rà thủ công và hỗ trợ xác thực thay thế, kiểm sai số theo nhóm",Trưởng vận hành tài xế,2,3
+R4,Bản sao Singapore hoặc nhà thầu phụ ngoài kiểm soát,CHUYEN_NUOC_NGOAI,3,3,"Xác minh nhà thầu, lập hồ sơ chuyển, thử nghiệm xóa và dùng vùng Việt Nam nếu đáp ứng mục đích",Giám đốc vận hành,1,3
+R5,GPS ngoài chuyến và quyền SDK tiết lộ đời sống riêng của tài xế và người liên hệ,THU_THUA,3,3,"Tắt SDK mặc định, chặn quyền danh bạ và danh sách ứng dụng, chỉ thu trong chuyến và kiểm tra log mạng",Giám đốc sản phẩm,1,3
+R6,Ảnh hoặc lịch sử vị trí tồn tại quá lâu và có thể tái nhận dạng tài xế,LUU_QUA_HAN,3,3,Áp thời hạn xóa tự động tại kho và bản sao; thử phục hồi với danh sách yêu cầu xóa,Trưởng vận hành tài xế,1,3
+R7,Tài xế không biết điểm được dùng để kỷ luật và khó khiếu nại,KHONG_MINH_BACH,3,2,"Thông báo từng mục đích, cung cấp lý do và kênh khiếu nại; kiểm soát thời hạn giải quyết",Trưởng vận hành tài xế,1,2

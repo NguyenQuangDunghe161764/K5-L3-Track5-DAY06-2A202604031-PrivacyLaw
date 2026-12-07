@@ -1,2 +1,8 @@
 ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+P1,Xác thực người nhận chuyến và chống cho mượn tài khoản,KHONG_CO,anh_khuon_mat;ket_qua_khop;thoi_diem_quet,Luật 91/2025 Điều 9 và Điều 19(1)(d): chưa chứng minh sự cần thiết của thiết kế bắt buộc,Ảnh căn cước mỗi ca và vector trả về CaseCo chưa chứng minh cần thiết
+P2,Tính điểm an toàn để phản hồi và huấn luyện tài xế,KHONG_CO,diem_an_toan;toa_do_gps;toc_do;gia_toc,Luật 91/2025 Điều 3 và Điều 19(1)(d): chỉ xem xét căn cứ thỏa thuận khi chứng minh cần thiết,"Tín hiệu tối thiểu trong chuyến, ưu tiên xử lý trên thiết bị"
+P3,Dùng điểm để ưu tiên xếp chuyến,KHONG_CO,diem_an_toan;muc_uu_tien,"Luật 91/2025 Điều 3, Điều 9 và Điều 19(1)(d): chưa có căn cứ riêng được chứng minh",Có tác động trực tiếp đến thu nhập
+P4,Dùng điểm để xét thưởng tháng và kỷ luật,KHONG_CO,diem_an_toan,"Luật 91/2025 Điều 3, Điều 9 và Điều 19(1)(d): chưa có căn cứ riêng được chứng minh",Cần tiêu chí và đánh giá có người xem xét
+P5,Nhà cung cấp cải thiện mô hình nhận diện riêng,KHONG_CO,anh_khuon_mat,"Luật 91/2025 Điều 2, Điều 3 và Điều 9: cần kiểm chứng khử nhận dạng và căn cứ cho xử lý trước khử nhận dạng",Từ chối điều khoản dùng lại; trường là đầu vào được suy đoán theo hợp đồng
+P6,Phân tích vận hành app bằng SDK,KHONG_CO,thoi_diem_quet,Luật 91/2025 Điều 3 và Điều 9: chưa chứng minh cơ sở hay nhu cầu SDK hiện tại,"Thời điểm sự kiện là ví dụ tín hiệu tối thiểu nội bộ, không phải dữ liệu xác nhận SDK đang nhận"
+P7,Khôi phục vận hành sau sự cố,KHONG_CO,ket_qua_khop;thoi_diem_quet;diem_an_toan,Luật 91/2025 Điều 3 và Điều 20: sao lưu chỉ phụ trợ cho xử lý gốc hợp lệ và cần đánh giá chuyển,Đây là tập tối thiểu đề xuất; loại điểm nếu chưa được phép tính

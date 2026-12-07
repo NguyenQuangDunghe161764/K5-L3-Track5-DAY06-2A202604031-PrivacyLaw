@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,"Luật 91/2025 Điều 19 khoản 1 điểm d: điểm đón và trả cần để thực hiện chuyến đã thỏa thuận, chỉ dùng trong phạm vi ghép xe và tính cước."
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,DONG_Y,DUNG_MUC_DICH;TRACH_NHIEM,"Tiếp thị theo lịch sử chuyến là mục đích riêng, cần đồng ý hợp lệ theo Điều 9 Luật 91/2025 trước khi gửi SMS."
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,TOI_THIEU;TRACH_NHIEM,"Ô bật sẵn không thể hiện đồng ý hợp lệ theo Điều 9 Luật 91/2025 và Điều 6 Nghị định 356/2025, đồng thời danh bạ chứa dữ liệu người khác."
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,TOI_THIEU;TRACH_NHIEM,"Điều 19 khoản 1 điểm c Luật 91/2025: xác minh thẩm quyền và phạm vi văn bản, chỉ cung cấp hành trình được yêu cầu và ghi nhận việc bàn giao."
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH;TRACH_NHIEM,Định giá bảo hiểm nằm ngoài mục đích đặt xe và hành vi mua bán dữ liệu cá nhân bị cấm trừ trường hợp luật có quy định khác theo Điều 7 Luật 91/2025.
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU,Điều 3 Luật 91/2025: lưu ảnh sinh trắc vô thời hạn sau khi tài xế nghỉ không tương xứng với mục đích mơ hồ; cần xóa theo lịch trừ phần có căn cứ giữ cụ thể.
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,LUAT_KHAC,TOI_THIEU;DUNG_MUC_DICH,"Theo Điều 2 Luật 91/2025, số liệu đã khử nhận dạng thực sự và không thể quy về cá nhân nằm ngoài phạm vi dữ liệu cá nhân; mã chỉ dùng để biểu diễn trường hợp này trong bộ kiểm."
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,TOI_THIEU;TRACH_NHIEM,"Điều 19 khoản 1 điểm a Luật 91/2025: trong tình huống SOS khẩn cấp, chỉ gửi vị trí cần để bảo vệ người gặp nguy hiểm tới người thân và dừng khi hết tình huống."
